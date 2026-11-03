@@ -1,0 +1,1 @@
+"""Intentar resolver el ejercicio 04_fuinciones.py pero esta vez con diccionarios"""
