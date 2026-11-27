@@ -43,7 +43,7 @@ for matches in range(1, 39):
         match_end = "TIE"
         points += 1
         tie += 1
-
+ 
 print("The team has ended the season with: " + str(points)
       + " points which are " + str(victory) + " wins, "+
       str(tie) + " ties and " + str(defeat) + " loses in " + str(matches) + " games played")
