@@ -1,0 +1,1 @@
+01/12/2026:  Vídeos de Statquest T1 + chuleta de Python + crear docs/LOG.md DONE
